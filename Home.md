@@ -7,4 +7,4 @@ Internal notes for support, onboarding and back office.
 
 ## Meeting recordings
 
-- [[Konsultacje 10.03.2026|Konsultacje-2026-03-10]]
+- [[Consultation 10.03.2026|Consultation-2026-03-10]]
